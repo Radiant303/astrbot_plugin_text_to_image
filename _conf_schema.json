@@ -1,0 +1,17 @@
+{
+  "enable_words": {
+    "description": "触发的字数阈值",
+    "type": "int",
+    "default": 150
+  },
+  "timeout": {
+    "description": "超时时间",
+    "type": "int",
+    "default": 30
+  },
+  "base_url": {
+    "description": "t2i地址",
+    "type": "string",
+    "default": "https://md.guoliguoli.cc/generate"
+  }
+}
